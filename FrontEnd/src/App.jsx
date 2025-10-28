@@ -108,7 +108,7 @@ function App() {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
   const [isLoggedIn, setIsLoggedIn] = useState(false); // Estamos logados?
   const [isAdmin, setIsAdmin] = useState(false); // FLAG simples enquanto não há sistema de usuários
-  const [isLoginModalOpen, setIsLoginModalOpen] = useState(false); // Modal de login
+  const [isAuthModalOpen, setIsAuthModalOpen] = useState(false); // Modal de login
   const [isWalletModalOpen, setIsWalletModalOpen] = useState(false); // Modal de carteira
   const [isProfileDropdownOpen, setIsProfileDropdownOpen] = useState(false); // Menu do perfil
   

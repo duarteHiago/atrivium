@@ -10,3 +10,5 @@ services:
     restart: unless-stopped
     volumes:
       - '../DataBase/postgres-data:/var/lib/postgresql/data'
+      
+      - '../DataBase/SQL:/docker-entrypoint-initdb.d'
